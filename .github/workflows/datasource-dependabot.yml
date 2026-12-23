@@ -7,7 +7,7 @@ on:
 
 jobs:
   update-data-source-tas-and-install-yml-apps:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     steps:
       - name: Checkout repository
